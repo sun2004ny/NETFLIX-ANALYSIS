@@ -24,4 +24,3 @@ Netflix is growing fast and adding lots of new content.
 
 ## 📁 File
 - Netflix Analysis.pptx – The final presentation
-- 
